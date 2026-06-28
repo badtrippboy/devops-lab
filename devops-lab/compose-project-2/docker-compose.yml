@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+    web:
+        image: nginx:alpine
+        ports:
+            - "8083:80"
+        volumes:
+            - ./html:/usr/share/nginx/html
+        depends_on:
+            - redis
+
+    redis:
+        image: redis:alpine
+        ports:
+            - "6380:6380"
+
+    postgres:
+        image: postgres:15-alpine
+        environment:
+            POSTGRES_USER: myuser
+            POSTGRES_PASSWORD: mypassword
+            POSTGRES_DB: mydb
+        ports:
+            - "5432:5432"

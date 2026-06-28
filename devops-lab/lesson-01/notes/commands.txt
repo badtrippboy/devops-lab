@@ -1,0 +1,7 @@
+My first commands Linux:
+pwd - pokazat` tekushuyu directoriyu
+ls - pokazat` soderjimoe papki
+cd - pereyti v druguyu papku
+mkdir - sozdat` papku
+touch - sozdat` pustoy fayl
+nano - tekstoviy redaktor v terminale
